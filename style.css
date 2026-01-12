@@ -1,0 +1,203 @@
+/* =========================
+   GLOBAL STYLE
+   ========================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+h4 {
+    font-weight: 600;
+}
+
+.container {
+    max-width: 900px;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+/* =========================
+   AUTH PAGE (LOGIN & REGISTER)
+   ========================= */
+.auth-page {
+    min-height: 100vh;
+    background:
+        url("asset/24.jpg") center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Login/Register */
+.auth-page .card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Judul */
+.auth-page h4 {
+    color: #0d6efd;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Input */
+.auth-page .form-control {
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* Tombol Login */
+.auth-page .btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.auth-page .btn-primary:hover {
+    opacity: 0.95;
+}
+
+/* Tombol Register */
+.auth-page .btn-success {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+/* Link */
+.auth-page a {
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.auth-page a:hover {
+    text-decoration: underline;
+}
+
+/* Alert */
+.auth-page .alert {
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+/* =========================
+   DASHBOARD PAGE
+   ========================= */
+.dashboard-page {
+    min-height: 100vh;
+    background:
+        url("asset/24.jpg") center / cover no-repeat;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card dashboard */
+.dashboard-page .card {
+    border-radius: 14px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+/* Judul dashboard */
+.dashboard-page h4,
+.dashboard-page h5 {
+    font-weight: 700;
+}
+
+/* Text lebih soft */
+.dashboard-page p,
+.dashboard-page li {
+    color: #444;
+}
+
+.navbar .btn-dashboard {
+    background-color: #000 !important;
+    color: #fff !important;
+    border: none;
+    font-weight: 600;
+}
+
+.navbar .btn-dashboard:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* =========================
+   ADMIN PAGE (KELOLA / TAMBAH / EDIT BUKU)
+   ========================= */
+.admin-page {
+    min-height: 100vh;
+    background:
+        url("asset/24.jpg") center / cover no-repeat;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   ADMIN PAGE LAYOUT
+   ========================= */
+.admin-page {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(13, 110, 253, 0.75),
+            rgba(13, 110, 253, 0.75)
+        ),
+        url("/asset/24.jpg") center / cover no-repeat;
+}
+
+/* Wrapper agar card full tinggi */
+.admin-wrapper {
+    min-height: calc(100vh - 70px); /* dikurangi tinggi navbar */
+    display: flex;
+    align-items: stretch;
+}
+
+/* Card Data Buku FULL KE BAWAH */
+.admin-wrapper .card {
+    width: 100%;
+    min-height: 100%;
+    border-radius: 18px;
+}
+
+
+/* Card admin */
+.admin-page .card,
+.admin-page table,
+.admin-page .container {
+    background: #ffffff;
+    border-radius: 14px;
+}
+
+/* Shadow biar ngambang */
+.admin-page .card,
+.admin-page table {
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+/* Judul halaman */
+.admin-page h3,
+.admin-page h4 {
+    font-weight: 700;
+}
+
+/* Table lebih rapi */
+.admin-page table {
+    overflow: hidden;
+}
+
+
+
